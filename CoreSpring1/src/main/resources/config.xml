@@ -7,23 +7,16 @@
        https://www.springframework.org/schema/beans/spring-beans.xsd">
 <!--    <bean id="Collegeinfo" class="org.example.entity.University"></bean>-->
 
+        <bean id="student" class="org.example.entity.Student">
+<!--            <constructor-arg value="24"/>-->
+<!--            <constructor-arg value="Amlan"/>-->
+<!--            <constructor-arg value="MCA"/>-->
+<!--            <constructor-arg value="240604"/>-->
 
-        <bean id="student1" class="org.example.entity.Student">
-            <constructor-arg value="24"/>
-            <constructor-arg value="Amlan"/>
-            <constructor-arg value="MCA"/>
-            <constructor-arg value="240604"/>
-
-<!--        <property name="id" value="1"/>-->
-<!--        <property name="name" value="Amlan"/>-->
-<!--        <property name="course" value="MCA"/>-->
-<!--        <property name="number" value="240604"/>-->
-<!--        <property name="university"/>-->
+        <property name="id" value="${student.id}"/>
+        <property name="name" value="${student.name}"/>
+        <property name="course" value="${student.course}"/>
+        <property name="number" value="${student.number}"/>
     </bean>
-<!--    <bean id="univ" class="org.example.entity.University">-->
-<!--        <property name="uname" value="CUTM"/>-->
-<!--        <property name="ccode" value="CT_Odisha"/>-->
-
-<!--    </bean>-->
 
 </beans>

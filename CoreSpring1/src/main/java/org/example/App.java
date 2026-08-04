@@ -9,7 +9,9 @@ public class App
     public static void main( String[] args )
     {
         ApplicationContext context = new ClassPathXmlApplicationContext("config.xml");
-        Student S1=(Student)context.getBean("student1");
+        Student S1= context.getBean("student", Student.class);
         S1.displayInfo();
+
+
     }
 }
